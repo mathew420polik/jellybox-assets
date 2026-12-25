@@ -13,3 +13,5 @@ https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZW
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
 https://abc.streamguys1.com/live/rnnsw/icecast.audio
+#EXTINF:-1 tvg-id="LofiBeats.de" tvg-chno="203" tvg-name="Lofi Beats" group-title="Radio" radio="true",Lofi Beats
+https://stream.laut.fm/lofi-beats
