@@ -19,3 +19,5 @@ https://stream.laut.fm/lofi-beats
 http://content.radiosega.net:8006/rs-mpeg.mp3
 #EXTINF:-1 tvg-id="SBSPopAsia.au" tvg-chno="205" tvg-name="SBS PopAsia" group-title="Radio" radio="true",SBS PopAsia
 https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+#EXTINF:-1 tvg-id="J1Hits.jp" tvg-chno="206" tvg-name="J1 Hits" group-title="Radio" radio="true",J1 Hits
+https://jenny.torontocast.com:2000/stream/J1HITS
