@@ -15,3 +15,7 @@ https://radionz.streamguys1.com/national/national/playlist.m3u8
 https://abc.streamguys1.com/live/rnnsw/icecast.audio
 #EXTINF:-1 tvg-id="LofiBeats.de" tvg-chno="203" tvg-name="Lofi Beats" group-title="Radio" radio="true",Lofi Beats
 https://stream.laut.fm/lofi-beats
+#EXTINF:-1 tvg-id="RadioSEGA.uk" tvg-chno="204" tvg-name="RadioSEGA" group-title="Radio" radio="true",RadioSEGA
+http://content.radiosega.net:8006/rs-mpeg.mp3
+#EXTINF:-1 tvg-id="SBSPopAsia.au" tvg-chno="205" tvg-name="SBS PopAsia" group-title="Radio" radio="true",SBS PopAsia
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
