@@ -7,6 +7,8 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="AccuWeatherNOW.us" tvg-chno="109" tvg-name="AccuWeather NOW" group-title="Weather",AccuWeather NOW
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
+#EXTINF:-1 tvg-id="CuriosityNOW.us" tvg-chno="110" tvg-name="Curiosity NOW" group-title="Documentaries",Curiosity NOW
+https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="RNZNational.nz" tvg-chno="201" tvg-name="RNZ National" group-title="Radio" radio="true",RNZ National
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
