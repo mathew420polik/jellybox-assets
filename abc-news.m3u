@@ -65,3 +65,5 @@ https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
 https://jenny.torontocast.com:2000/stream/J1HITS
 #EXTINF:-1 tvg-id="ListenMoe.jp" tvg-chno="207" tvg-name="LISTEN.moe" group-title="Radio" radio="true",LISTEN.moe
 https://listen.moe/stream
+#EXTINF:-1 tvg-id="SWRFM.au" tvg-chno="208" tvg-name="SWR 99.9 FM" group-title="Radio" radio="true",SWR 99.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SWRFMAAC.aac
