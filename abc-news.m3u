@@ -39,6 +39,8 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951473/hls/playlist.m3u8?ads.xumo_c
 https://rpn.bozztv.com/gusa/gusa-nostalgia/index.m3u8
 #EXTINF:-1 tvg-id="NASAPlus.us" tvg-chno="125" tvg-name="NASA+" group-title="Science & Space",NASA+
 https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus.m3u8
+#EXTINF:-1 tvg-id="UnsolvedMysteries.us" tvg-chno="126" tvg-name="Unsolved Mysteries" group-title="Mystery & Crime",Unsolved Mysteries
+https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="RNZNational.nz" tvg-chno="201" tvg-name="RNZ National" group-title="Radio" radio="true",RNZ National
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
