@@ -15,6 +15,8 @@ https://i.mjh.nz/.r/real-renovations-fast.m3u8
 https://jmp2.uk/plu-691cf0410a78a9ce61ad2121.m3u8
 #EXTINF:-1 tvg-id="RecipeTV.us" tvg-chno="113" tvg-name="Recipe.TV" group-title="Food",Recipe.TV
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="AutenticTravel.de" tvg-chno="114" tvg-name="Autentic Travel" group-title="Travel",Autentic Travel
+https://autentic-autentictravel-1-gb.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RNZNational.nz" tvg-chno="201" tvg-name="RNZ National" group-title="Radio" radio="true",RNZ National
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
