@@ -47,8 +47,8 @@ https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smi
 https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-chno="129" tvg-name="CNN International" group-title="News",CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurboTV.us" tvg-chno="130" tvg-name="Discovery Turbo TV" group-title="Automotive",Discovery Turbo TV
-https://dtqutq7lmcchv.cloudfront.net/10001/99951438/hls/playlist.m3u8?ads.xumo_channelId=99951438
+#EXTINF:-1 tvg-id="Speedvision.us" tvg-chno="130" tvg-name="Speedvision" group-title="Automotive",Speedvision
+https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RNZNational.nz" tvg-chno="201" tvg-name="RNZ National" group-title="Radio" radio="true",RNZ National
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
