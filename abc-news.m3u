@@ -21,6 +21,8 @@ https://autentic-autentictravel-1-gb.lg.wurl.tv/playlist.m3u8
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-chno="117" tvg-name="TV Tokyo" group-title="International",TV Tokyo
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="CNA.sg" tvg-chno="118" tvg-name="CNA" group-title="News",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 #EXTINF:-1 tvg-id="RNZNational.nz" tvg-chno="201" tvg-name="RNZ National" group-title="Radio" radio="true",RNZ National
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
