@@ -66,6 +66,8 @@ https://jenny.torontocast.com:2000/stream/J1HITS
 #EXTINF:-1 tvg-id="ListenMoe.jp" tvg-chno="207" tvg-name="LISTEN.moe" group-title="Radio" radio="true",LISTEN.moe
 https://listen.moe/stream
 #EXTINF:-1 tvg-id="SWRFM.au" tvg-chno="208" tvg-name="SWR 99.9 FM" group-title="Radio" radio="true",SWR 99.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SWRFMAAC.aac
 #EXTINF:-1 tvg-id="TripleJ.au" tvg-chno="209" tvg-name="Triple J" group-title="Radio" radio="true",Triple J
 https://abc.streamguys1.com/live/triplejnsw/icecast.audio
-https://playerservices.streamtheworld.com/api/livestream-redirect/SWRFMAAC.aac
+#EXTINF:-1 tvg-id="NightrideFM" tvg-chno="210" tvg-name="Nightride FM" group-title="Radio" radio="true",Nightride FM
+https://stream.nightride.fm/nightride.mp3
