@@ -42,7 +42,7 @@ https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-
 #EXTINF:-1 tvg-id="UnsolvedMysteries.us" tvg-chno="126" tvg-name="Unsolved Mysteries" group-title="Mystery & Crime",Unsolved Mysteries
 https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr" tvg-chno="127" tvg-name="Arirang TV" group-title="International",Arirang TV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RNZNational.nz" tvg-chno="201" tvg-name="RNZ National" group-title="Radio" radio="true",RNZ National
 https://radionz.streamguys1.com/national/national/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCRadioNational.au" tvg-chno="202" tvg-name="ABC Radio National" group-title="Radio" radio="true",ABC Radio National
